@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.2](https://github.com/nickersan/tn-query-jpa/compare/v1.0.1...v1.0.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update tn-parent to 4.4.0 ([#11](https://github.com/nickersan/tn-query-jpa/issues/11)) ([1fd36d3](https://github.com/nickersan/tn-query-jpa/commit/1fd36d3142292d15d607ec35d2fd8c93f9e1da0a))
+
 ## [1.0.1](https://github.com/nickersan/tn-query-jpa/compare/v1.0.0...v1.0.1) (2025-10-04)
 
 
